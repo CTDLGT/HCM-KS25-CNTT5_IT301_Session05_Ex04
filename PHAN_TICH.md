@@ -1,7 +1,5 @@
 # Bài 4 · Lịch trực tài xế GrabBike
 
-Bản tham khảo có hỗ trợ AI dành cho việc ôn tập. Đề yêu cầu bài nộp ở mức AI-0.
-
 ## 1. Sơ đồ tham chiếu của lịch cũ
 
 ```text
